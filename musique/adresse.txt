@@ -1,0 +1,4 @@
+# Adresse HTTPS où le dossier publier/musique/ sera en ligne (une seule ligne, sans espace).
+# Exemple GitHub Pages : https://votre-compte.github.io/auraroom-media/musique/
+# Remplacez la ligne ci-dessous puis relancez PREPARER-MUSIQUE.bat.
+https://VOTRE-COMPTE.github.io/VOTRE-DEPOT/musique/
